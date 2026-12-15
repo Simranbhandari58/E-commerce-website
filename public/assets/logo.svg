@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Kesar Kreation Threads Crest">
+  <circle cx="120" cy="120" r="116" fill="#FAF7F2" stroke="#5B1B22" stroke-width="4"/>
+  <circle cx="120" cy="120" r="106" fill="none" stroke="#A67C37" stroke-width="1.8"/>
+  <circle cx="120" cy="120" r="70" fill="none" stroke="#A67C37" stroke-width="1.5"/>
+  <defs>
+    <path id="topArc" d="M 34,120 A 86,86 0 1,1 206,120" />
+    <path id="bottomArc" d="M 42,126 A 78,78 0 0,0 198,126" />
+  </defs>
+  <text fill="#5B1B22" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" letter-spacing="3.2">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">KESAR KREATION</textPath>
+  </text>
+  <text fill="#5B1B22" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" letter-spacing="4">
+    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">THREADS</textPath>
+  </text>
+  <!-- Lotus Petals -->
+  <g transform="translate(120,124)">
+    <path d="M0,-48 C14,-30 16,-8 0,12 C-16,-8 -14,-30 0,-48 Z" fill="#D89A4B" stroke="#5B1B22" stroke-width="2"/>
+    <path d="M-4,-40 C-26,-32 -38,-12 -24,10 C-12,0 -6,-18 -4,-40 Z" fill="#C76A3C" stroke="#5B1B22" stroke-width="2"/>
+    <path d="M4,-40 C26,-32 38,-12 24,10 C12,0 6,-18 4,-40 Z" fill="#C76A3C" stroke="#5B1B22" stroke-width="2"/>
+    <path d="M-20,-10 C-44,-14 -54,2 -36,18 C-22,14 -14,2 -20,-10 Z" fill="#8B2E31" stroke="#5B1B22" stroke-width="2"/>
+    <path d="M20,-10 C44,-14 54,2 36,18 C22,14 14,2 20,-10 Z" fill="#8B2E31" stroke="#5B1B22" stroke-width="2"/>
+    <path d="M-32,16 Q0,28 32,16 Q16,32 0,30 Q-16,32 -32,16 Z" fill="#A67C37" stroke="#5B1B22" stroke-width="1.8"/>
+    <circle cx="0" cy="-6" r="15" fill="#FAF7F2" stroke="#5B1B22" stroke-width="2"/>
+    <text x="0" y="1" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#5B1B22">K</text>
+  </g>
+</svg>
